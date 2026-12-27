@@ -1,0 +1,15 @@
+<article class="bib-paper">
+  <div class="venue"><span>{{ entry.abbr | default: entry.type }}</span><small>{{ entry.year }}</small></div>
+  <div class="bib-content">
+    <h3>{{ entry.title }}</h3>
+    <p class="bib-reference">{{ reference }}</p>
+    <div class="paper-links">
+      {% if entry.html %}<a href="{{ entry.html }}">Paper ↗</a>{% endif %}
+      {% if entry.arxiv %}<a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv ↗</a>{% endif %}
+      {% if entry.pdf %}<a href="{{ entry.pdf }}">PDF ↗</a>{% endif %}
+      {% if entry.code %}<a href="{{ entry.code }}">Code ↗</a>{% endif %}
+    </div>
+    {% if entry.abstract %}<details><summary>Abstract</summary><p>{{ entry.abstract }}</p></details>{% endif %}
+    {% if entry.bibtex_show %}<details><summary>BibTeX</summary><pre>{{ entry.bibtex | escape }}</pre></details>{% endif %}
+  </div>
+</article>
