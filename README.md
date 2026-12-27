@@ -12,7 +12,7 @@ Built with [Jekyll](https://jekyllrb.com/) and the
 
 ```
 _bibliography/papers.bib   publications — the single source of truth
-_pages/                    about (landing), publications, news, cv, 404
+_pages/                    about (landing), publications, news, 404
 _news/                     short announcements shown on the landing page
 _data/socials.yml          email, Scholar id, GitHub, LinkedIn, X
 _config.yml                site settings
@@ -25,11 +25,13 @@ Add one BibTeX entry to `_bibliography/papers.bib` and push. Useful fields:
 | Field | Effect |
 | --- | --- |
 | `abbr` | venue badge on the left |
-| `selected={true}` | also show it on the landing page |
+| `selected={true}` | mark a publication as selected |
 | `bibtex_show={true}` | adds a copyable BibTeX button |
 | `arxiv`, `html`, `pdf`, `code` | link buttons |
 | `award` | highlighted note under the entry |
 | `abstract` | expandable abstract |
+
+The landing page uses three manually curated featured papers in `_pages/about.html`; the full publications page is generated from BibTeX. News on the landing page is generated from `_news/`.
 
 ## Deploying
 
